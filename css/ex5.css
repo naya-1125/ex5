@@ -3,6 +3,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@200..900&display=swap');
 
+/* 讓跳轉帶有滑順的滾動動畫，而不是瞬間閃過去 */
+html {
+  scroll-behavior: smooth;
+}
+
+
 :root{
     --white:rgba(255, 255, 255, 1);
     --white_alpha:rgba(255, 255, 255, 0.3);
