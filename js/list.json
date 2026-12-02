@@ -1,64 +1,82 @@
 [
     {
-       "image": "images/s1.jpg",
-        "title": "海景",
+       "image": "images/s1 (2).jpg",
+        "title": "包裝",
         "material": "照片",
         "size": "20 x 30 cm",
-        "year": "2023",
+        "year": "2026",
         "type": "sea"
     },
 
     {
-        "image": "images/s2.jpg",
-        "title": "海景",
+        "image": "images/s2 (2).jpg",
+        "title": "海報",
         "material": "照片",
         "size": "20 x 30 cm",
-        "year": "2023",
+        "year": "2026",
         "type": "sea"
     },
 
     {
-        "image": "images/s3.jpg",
-        "title": "海景",
+        "image": "images/s3 (2).jpg",
+        "title": "展覽",
         "material": "照片",
         "size": "20 x 30 cm",
-        "year": "2023",
+        "year": "2026",
         "type": "sea"
     },
 
     {
-        "image": "images/b1.jpg",
-        "title": "海景",
+        "image": "images/b1 (2).jpg",
+        "title": "打洞音樂",
         "material": "照片",
         "size": "20 x 30 cm",
-        "year": "2023",
+        "year": "2026",
         "type": "insect"
     },
 
     {
-        "image": "images/b2.jpg",
-        "title": "海景",
+        "image": "images/b2 (2).jpg",
+        "title": "光束逮捕",
         "material": "照片",
         "size": "20 x 30 cm",
-        "year": "2023",
+        "year": "2026",
+        "type": "insect"
+    },
+
+        {
+        "image": "images/b3.jpg",
+        "title": "置身海中",
+        "material": "照片",
+        "size": "20 x 30 cm",
+        "year": "2026",
         "type": "insect"
     },
 
     {
-        "image": "images/f1.jpg",
-        "title": "海景",
+        "image": "images/f1 (2).jpg",
+        "title": "黃金",
         "material": "照片",
         "size": "20 x 30 cm",
-        "year": "2023",
+        "year": "2026",
         "type": "flower"
     },
 
     {
-        "image": "images/f2.jpg",
-        "title": "海景",
+        "image": "images/f2 (2).jpg",
+        "title": "火燒",
         "material": "照片",
         "size": "20 x 30 cm",
-        "year": "2023",
+        "year": "2026",
+        "type": "flower"
+    },
+
+    {
+        "image": "images/f3.jpg",
+        "title": "沉寂",
+        "material": "照片",
+        "size": "20 x 30 cm",
+        "year": "2026",
         "type": "flower"
     }
 ]

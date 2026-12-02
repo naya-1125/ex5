@@ -64,11 +64,11 @@ $(".list").eq(0).click();
 
 //swiper
 	var swiper = new Swiper('.mySwiper', {
-        speed:3000,
+        speed:5000,
 		spaceBetween: 0,
         centeredSlides: true,
         autoplay: {
-          delay: 5000,
+          delay: 8000,
           disableOnInteraction: false,
         },
         pagination: {

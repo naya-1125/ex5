@@ -13,23 +13,35 @@ html {
     --white:rgba(255, 255, 255, 1);
     --white_alpha:rgba(255, 255, 255, 0.3);
 
-    --themecolor:rgba(254, 250, 224, 1);
-    --themecolor_dark:rgba(38, 50, 22, 1);
+    --themecolor:#fff1f5;
+    --themecolor_dark:rgb(145, 177, 102);
     
-    --textcolor:rgba(188, 108, 37, 1);
+    --textcolor:rgb(37, 97, 188);
     --textcolor_l:rgba(188, 108, 37, .3);
-    --textcolor_d:rgba(60, 42, 28, 1);
-    --textcolor_h:rgba(240, 180, 40, 1);
+    --textcolor_d:rgb(28, 60, 41);
+    --textcolor_h:rgb(104, 10, 68);
     --textshadow:rgba(60, 42, 28, 0.5);
 
-    --swiper-theme-color:rgba(188, 108, 37, 1);
+    --swiper-theme-color:rgb(255, 255, 255, 0.3);
+}
+
+/* 1. 平常狀態：卡片內的圖片呈現「暖棕/雙色調」風格 */
+.card img {
+  filter: sepia(100%) hue-rotate(50deg) contrast(70%);
+  transition: filter 0.3s ease;
+}
+
+/* 2. 滑鼠碰觸到整個卡片（.card）時：圖片恢復原色 */
+.card:hover img,
+.card:active img {
+  filter: sepia(0%) hue-rotate(0deg) contrast(100%);
 }
 
 body{
     padding: 0;
     margin: 0;
     font-size: 1.3rem;
-    color:rgba(188, 108, 37, 1);
+    color:rgb(46, 87, 52);
     background: var(--themecolor);
     font-family: "Montserrat", "Noto Sans TC", sans-serif;
 }
@@ -41,7 +53,7 @@ body{
 
 a{
     text-decoration: none;
-    color: rgba(188, 108, 37, 1);
+    color: rgb(46, 87, 52);
     display: inline-block;
 }
 
@@ -162,12 +174,12 @@ aside .list{
 }
 
 .list:hover{
-    border-top: solid 5px rgba(188, 108, 37, 1);
+    border-top: solid 5px rgba(145, 177, 102);
 	cursor:pointer;
 }
 
 aside .ch_bg{
-	border-top: solid 5px rgba(188, 108, 37, 1);
+	border-top: solid 5px rgba(188, 37, 130);
 }
 
 /*article*/
@@ -240,7 +252,7 @@ article{
     border-radius: 50%;
     text-align: center;
     line-height:50px;
-    background:rgba(188, 108, 37, 1);
+    background:rgb(188, 37, 130);
     color:var(--white);
 }
 
@@ -255,6 +267,7 @@ footer{
     width: 100%;
     padding: 50px 0px;
     text-align: center;
+    
 }
 
 /*for tablets*/
