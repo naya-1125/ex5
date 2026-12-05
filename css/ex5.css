@@ -2,6 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital@0;1&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Staatliches&display=swap');
 
 /* 讓跳轉帶有滑順的滾動動畫，而不是瞬間閃過去 */
 html {
@@ -91,6 +92,7 @@ nav{
     background: var(--themecolor_dark);
     display: flex;
     justify-content:center;
+    font-family: "Bitcount Grid Double", system-ui;
 }
 
 nav a{
@@ -117,11 +119,11 @@ nav a{
 	left:50%;
 	transform: translate(-50%, -50%);
 
-    font-family: "Moirai One", system-ui;
+    font-family: "Bitcount Grid Double", system-ui;
     font-size: 150px;
-    color:var(--white_alpha);
-    text-shadow: 0 4px 24px var(--textshadow);
-}
+    color: #ffffff; 
+    text-shadow: 0 4px 14px rgba(255, 255, 255, 0.6); 
+    }
 
 .swiper-slide img{
     display: block;
@@ -155,7 +157,7 @@ section{
 section h1{
     flex:1;
     text-align: center;
-    font-family: "Moirai One", system-ui;
+    font-family: "Bitcount Grid Double", system-ui;
 }
 
 /*aside*/
@@ -254,6 +256,7 @@ article{
     line-height:50px;
     background:rgb(188, 37, 130);
     color:var(--white);
+    font-family: "Bitcount Grid Double", system-ui;
 }
 
 .totopbt a:hover{
